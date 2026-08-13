@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; img-src 'self' data:;">
+  <meta name="description" content="Informacja o przetwarzaniu danych osobowych zgodnie z RODO — Apluss 2 sp. z o.o." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="preload" href="https://fonts.gstatic.com/s/outfit/v11/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC1O4-0.woff2" as="font" type="font/woff2" crossorigin>
+  <title>RODO — Ochrona Danych Osobowych | Apluss 2 sp. z o.o.</title>
+  <link rel="canonical" href="https://apluss2.pl/rodo" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .legal-page {
+      min-height: 100vh;
+      padding: 120px 0 80px;
+    }
+    .legal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 56px 64px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .legal-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(230, 57, 70, 0.1);
+      border: 1px solid rgba(230, 57, 70, 0.25);
+      color: var(--primary);
+      font-family: var(--font-heading);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 6px 18px;
+      border-radius: 50px;
+      margin-bottom: 20px;
+    }
+    .legal-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 800;
+      margin-bottom: 10px;
+      letter-spacing: -0.5px;
+    }
+    .legal-date {
+      color: var(--text-dim);
+      font-size: 0.85rem;
+      margin-bottom: 48px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;    /* I-6: prevents long date string overflow */
+      row-gap: 4px;
+    }
+    .legal-date i { color: var(--primary); }
+    .legal-section {
+      margin-bottom: 40px;
+    }
+    .legal-section h2 {
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .legal-section h2 i {
+      color: var(--primary);
+      font-size: 1rem;
+    }
+    .legal-section p {
+      color: var(--text-muted);
+      line-height: 1.85;
+      margin-bottom: 14px;
+      font-size: 0.95rem;
+    }
+    .legal-section ul {
+      margin: 12px 0 14px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .legal-section ul li {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.75;
+      padding-left: 18px;
+      position: relative;
+      margin-bottom: 2px;
+    }
+    .legal-section ul li::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      background: var(--primary);
+      border-radius: 50%;
+      position: absolute;
+      left: 0;
+      top: 10px;
+      flex-shrink: 0;
+    }
+    .legal-section strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+    .legal-contact-box {
+      background: rgba(230, 57, 70, 0.06);
+      border: 1px solid rgba(230, 57, 70, 0.2);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      margin-top: 12px;
+    }
+    .legal-contact-box p {
+      margin-bottom: 6px;
+    }
+    .legal-contact-box a { color: var(--primary); }
+    .legal-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 32px;
+      transition: var(--transition);
+    }
+    .legal-back:hover {
+      color: var(--primary);
+      transform: translateX(-4px);
+    }
+    .rights-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .right-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 18px 20px;
+      transition: var(--transition);
+    }
+    .right-card:hover {
+      border-color: rgba(230, 57, 70, 0.3);
+    }
+    .right-card-icon {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+    .right-card h3 {
+      font-family: var(--font-heading);
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .right-card p {
+      font-size: 0.82rem;
+      margin-bottom: 0;
+    }
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(230,57,70,0.07), rgba(244,162,97,0.05));
+      border: 1px solid rgba(230, 57, 70, 0.2);
+      border-left: 4px solid var(--primary);
+      border-radius: var(--radius-sm);
+      padding: 20px 24px;
+      margin: 20px 0;
+    }
+    .highlight-box p { margin-bottom: 0; }
+    @media (max-width: 768px) {
+      .legal-card { padding: 36px 24px; }
+      /* m-5: rights-grid stays 2-col until 600px — fits fine at 768px */
+    }
+    @media (max-width: 600px) {
+      .rights-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .legal-card { padding: 28px 18px; border-radius: var(--radius); }
+      .legal-page { padding: 100px 0 60px; }
+      .legal-contact-box { padding: 16px 14px; } /* m-8: prevent phone wrap on 320px */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar scrolled" id="navbar" role="navigation" aria-label="Nawigacja główna">
+    <div class="nav-container">
+      <a href="/" class="nav-logo" aria-label="Apluss 2 – strona główna">
+        <div class="logo-flame">🔥</div>
+        <div class="logo-text">
+          <span class="logo-name">Apluss 2</span>
+          <span class="logo-sub">sp. z o.o.</span>
+        </div>
+      </a>
+      <a href="index.html#kontakt" class="btn btn-primary nav-cta">Zapisz się</a>
+    </div>
+  </nav>
+
+  <main id="main-content" class="legal-page">
+    <div class="container">
+
+      <a href="/" class="legal-back">
+        <i class="fas fa-arrow-left" aria-hidden="true"></i>
+        Wróć na stronę główną
+      </a>
+
+      <div class="legal-card">
+        <span class="legal-badge"><i class="fas fa-lock" aria-hidden="true"></i> RODO / GDPR</span>
+        <h1 class="legal-title">Ochrona Danych Osobowych</h1>
+        <p class="legal-date">
+          <i class="fas fa-calendar" aria-hidden="true"></i>
+          Zgodnie z RODO (Rozporządzenie UE 2016/679) | Aktualizacja: 20 maja 2026 r.
+        </p>
+
+        <div class="highlight-box">
+          <p>Niniejszy dokument stanowi <strong>klauzulę informacyjną</strong> dotyczącą przetwarzania danych osobowych przez Apluss 2 sp. z o.o., sporządzoną zgodnie z art. 13 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).</p>
+        </div>
+
+        <div class="legal-section">
+          <h2><i class="fas fa-building" aria-hidden="true"></i> 1. Administrator Danych</h2>
+          <p>Administratorem Twoich danych osobowych jest:</p>
+          <div class="legal-contact-box">
+            <p><strong>Apluss 2 sp. z o.o.</strong></p>
+            <p>📞 Telefon: <a href="tel:+48517570460">+48 517 570 460</a></p>
+            <p>✉️ Email: <a href="mailto:kontakt@apluss2.pl">kontakt@apluss2.pl</a></p>
+            <p>🕐 Dni i godziny pracy: Pn – Pt, 8:00 – 18:00</p>
+          </div>
+        </div>
+
+        <div class="legal-section">
+          <h2><i class="fas fa-list-check" aria-hidden="true"></i> 2. Cele i Podstawy Prawne Przetwarzania</h2>
+          <p>Przetwarzamy Twoje dane osobowe w następujących celach i na następujących podstawach prawnych:</p>
+          <ul>
+            <li>
+              <span><strong>Zawarcie i realizacja umowy szkoleniowej</strong> (art. 6 ust. 1 lit. b RODO) — w celu zapisania na kurs, wystawienia zaświadczenia lub certyfikatu, rozliczenia płatności</span>
+            </li>
+            <li>
+              <span><strong>Kontakt przez formularz</strong> (art. 6 ust. 1 lit. f RODO) — uzasadniony interes administratora polegający na odpowiedzi na zapytania</span>
+            </li>
+            <li>
+              <span><strong>Wypełnienie obowiązków prawnych</strong> (art. 6 ust. 1 lit. c RODO) — wystawianie faktur, archiwizacja dokumentacji wymaganej przez przepisy prawa</span>
+            </li>
+            <li>
+              <span><strong>Marketing usług własnych</strong> (art. 6 ust. 1 lit. a RODO) — wyłącznie na podstawie dobrowolnie wyrażonej zgody</span>
+            </li>
+            <li>
+              <span><strong>Obrona przed ewentualnymi roszczeniami</strong> (art. 6 ust. 1 lit. f RODO) — uzasadniony interes administratora</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="legal-section">
+          <h2><i class="fas fa-database" aria-hidden="true"></i> 3. Kategorie Przetwarzanych Danych</h2>
+          <ul>
+            <li>Imię i nazwisko</li>
+            <li>Adres e-mail</li>
+            <li>Numer telefonu</li>
+            <li>Treść korespondencji</li>
+            <li>Dane niezbędne do wystawienia dokumentów uczestnictwa w szkoleniu</li>
+            <li>Dane techniczne (adres IP, pliki cookies — wyłącznie do celów technicznych)</li>
+          </ul>
+          <p>Nie przetwarzamy danych należących do szczególnych kategorii (danych wrażliwych) w rozumieniu art. 9 RODO.</p>
+        </div>
+
+        <div class="legal-section">
+          <h2><i class="fas fa-clock" aria-hidden="true"></i> 4. Okres Przechowywania Danych</h2>
+          <ul>
+            <li>Dane związane z umową szkoleniową — przez <strong>5 lat</strong> od zakończenia umowy (wymogi podatkowe i archiwizacyjne)</li>
+            <li>Dane z formularza kontaktowego — przez czas niezbędny do obsługi zapytania, max. <strong>2 lata</strong></li>
+            <li>Dane przetwarzane na podstawie zgody — do momentu <strong>cofnięcia zgody</strong></li>
+            <li>Dane do celów obrony przed roszczeniami — przez okres <strong>przedawnienia roszczeń</strong> (zwykle 3–6 lat)</li>
+          </ul>
+        </div>
+
+        <div class="legal-section">
+          <h2><i class="fas fa-user-shield" aria-hidden="true"></i> 5. Twoje Prawa</h2>
+          <p>Na podstawie RODO przysługują Ci następujące prawa:</p>
+          <div class="rights-grid">
+            <div class="right-card">
+              <div class="right-card-icon">👁️</div>
+              <h3>Prawo dostępu</h3>
+              <p>Możesz zażądać informacji o tym, jakie Twoje dane przetwarzamy</p>
+            </div>
+            <div class="right-card">
+              <div class="right-card-icon">✏️</div>
+              <h3>Prawo do sprostowania</h3>
+              <p>Możesz poprawić nieprawidłowe lub uzupełnić niekompletne dane</p>
+            </div>
+            <div class="right-card">
+              <div class="right-card-icon">🗑️</div>
+              <h3>Prawo do usunięcia</h3>
+              <p>Możesz żądać usunięcia danych („prawo do bycia zapomnianym")</p>
+            </div>
+            <div class="right-card">
+              <div class="right-card-icon">⏸️</div>
+              <h3>Prawo do ograniczenia</h3>
+              <p>Możesz ograniczyć zakres przetwarzania Twoich danych</p>
+            </div>
+            <div class="right-card">
+              <div class="right-card-icon">📦</div>
+              <h3>Prawo do przenoszenia</h3>
+              <p>Możesz otrzymać dane w formacie nadającym się do odczytu maszynowego</p>
+            </div>
+            <div class="right-card">
+              <div class="right-card-icon">✋</div>
+              <h3>Prawo do sprzeciwu</h3>
+              <p>Możesz wnieść sprzeciw wobec przetwarzania na podstawie uzasadnionego interesu</p>
+            </div>
+          </div>
+          <p style="margin-top: 20px;">Aby skorzystać z powyższych praw, wyślij wiadomość na <a href="mailto:kontakt@apluss2.pl" style="color: var(--primary)">kontakt@apluss2.pl</a>. Odpowiemy w ciągu <strong>30 dni</strong> od otrzymania żądania.</p>
+        </div>
+
+        <div class="legal-section">
+          <h2><i class="fas fa-undo" aria-hidden="true"></i> 6. Cofnięcie Zgody</h2>
+          <p>Jeżeli przetwarzamy Twoje dane na podstawie zgody (art. 6 ust. 1 lit. a RODO), masz prawo cofnąć ją w dowolnym momencie. Cofnięcie zgody nie wpływa na zgodność z prawem przetwarzania, które miało miejsce przed jej cofnięciem.</p>
+          <p>Zgodę możesz cofnąć kontaktując się z nami mailowo: <a href="mailto:kontakt@apluss2.pl" style="color: var(--primary)">kontakt@apluss2.pl</a></p>
+        </div>
+
+        <div class="legal-section">
+          <h2><i class="fas fa-share-nodes" aria-hidden="true"></i> 7. Odbiorcy Danych</h2>
+          <p>Twoje dane mogą być przekazywane wyłącznie podmiotom niezbędnym do realizacji celów przetwarzania:</p>
+          <ul>
+            <li>Dostawcy usług informatycznych (hosting, poczta elektroniczna) — na podstawie umów powierzenia przetwarzania danych</li>
+            <li>Biuro rachunkowe obsługujące firmę — w zakresie niezbędnym do rozliczeń</li>
+            <li>Instytucje certyfikujące lub współpracujące — w zakresie wydawania certyfikatów szkoleniowych</li>
+            <li>Organy państwowe — wyłącznie gdy wymagają tego obowiązujące przepisy prawa</li>
+          </ul>
+          <p>Nie przekazujemy danych do państw trzecich poza Europejski Obszar Gospodarczy (EOG).</p>
+        </div>
+
+        <div class="legal-section">
+          <h2><i class="fas fa-gavel" aria-hidden="true"></i> 8. Prawo do Skargi</h2>
+          <p>Jeżeli uważasz, że przetwarzanie Twoich danych osobowych narusza przepisy RODO, masz prawo wniesienia skargi do organu nadzorczego:</p>
+          <div class="legal-contact-box">
+            <p><strong>Prezes Urzędu Ochrony Danych Osobowych (PUODO)</strong></p>
+            <p>📍 ul. Stawki 2, 00-193 Warszawa</p>
+            <p>📞 Tel.: 22 531 03 00</p>
+            <p>🌐 <a href="https://www.uodo.gov.pl" target="_blank" rel="noopener noreferrer">www.uodo.gov.pl</a></p>
+          </div>
+        </div>
+
+        <div class="legal-section">
+          <h2><i class="fas fa-info-circle" aria-hidden="true"></i> 9. Dobrowolność Podania Danych</h2>
+          <p>Podanie danych w formularzu kontaktowym jest <strong>dobrowolne</strong>, jednak niezbędne do udzielenia odpowiedzi na Twoje zapytanie lub realizacji usługi szkoleniowej. Brak podania danych uniemożliwi nam kontakt z Tobą.</p>
+          <p>Dane wymagane przepisami prawa (np. do wystawienia faktury) mają charakter obligatoryjny.</p>
+        </div>
+
+        <div class="legal-section">
+          <h2><i class="fas fa-robot" aria-hidden="true"></i> 10. Automatyczne Podejmowanie Decyzji</h2>
+          <p>Nie stosujemy zautomatyzowanego podejmowania decyzji ani profilowania w rozumieniu art. 22 RODO. Twoje dane nie są przetwarzane w sposób, który wywoływałby wobec Ciebie skutki prawne lub w podobny sposób istotnie na Ciebie wpływał.</p>
+        </div>
+
+        <div class="legal-section">
+          <h2><i class="fas fa-envelope" aria-hidden="true"></i> 11. Kontakt w Sprawach RODO</h2>
+          <div class="legal-contact-box">
+            <p><strong>Apluss 2 sp. z o.o.</strong></p>
+            <p>📞 <a href="tel:+48517570460">+48 517 570 460</a></p>
+            <p>✉️ <a href="mailto:kontakt@apluss2.pl">kontakt@apluss2.pl</a></p>
+            <p>🕐 Pn – Pt, 8:00 – 18:00</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <p>© 2026 Apluss 2 sp. z o.o. Wszelkie prawa zastrzeżone.</p>
+        <div class="footer-legal">
+          <a href="/polityka-prywatnosci">Polityka Prywatności</a>
+          <a href="/rodo" aria-current="page">RODO</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    if (window.location.protocol === "file:") {
+      document.querySelectorAll('a[href^="/"]').forEach(link => {
+        const href = link.getAttribute("href");
+        if (href === "/") {
+          link.setAttribute("href", "index.html");
+        } else if (href === "/polityka-prywatnosci" || href === "/rodo") {
+          link.setAttribute("href", href.substring(1) + ".html");
+        }
+      });
+    }
+  </script>
+</body>
+</html>
+
+
+
+
